@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110">
+<rect width="420" height="110" rx="18" fill="#fffaf4"/>
+<g transform="translate(14 12)">
+<circle cx="43" cy="43" r="40" fill="#f7d9c7"/>
+<path d="M12 56h62l-7 23H19z" fill="#b84d35"/>
+<path d="M18 53c0-19 11-31 25-31s25 12 25 31z" fill="#f4a261"/>
+<path d="M18 49c8-7 15 5 25-2s16 5 25-1" fill="none" stroke="#fff4dc" stroke-width="5" stroke-linecap="round"/>
+<circle cx="31" cy="34" r="3" fill="#fff4dc"/><circle cx="48" cy="29" r="3" fill="#fff4dc"/><circle cx="57" cy="41" r="3" fill="#fff4dc"/>
+<path d="M43 13c-6-8 7-9 2-14" fill="none" stroke="#d97745" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="112" y="52" font-family="Georgia,serif" font-size="34" font-weight="bold" fill="#6b2d22">MOORTHI</text>
+<text x="114" y="82" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="4" fill="#d97745">CAKE SHOP</text>
+</svg>
